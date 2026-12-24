@@ -344,6 +344,10 @@
             "price": 3.5
           },
           {
+            "label": "Extra Lox",
+            "price": 4.5
+          },
+          {
             "label": "Sprouts",
             "price": 1.5
           },
@@ -575,7 +579,7 @@
         {
           "name": "Bakers Dozen",
           "desc": "Choose up to ANY 13 bagels",
-          "price": "$25.50",
+          "price": "$22.50",
           "image": "images/bagel/bakersdozen.jpg",
           "optionsPreset": "bakersDozen"
         }
