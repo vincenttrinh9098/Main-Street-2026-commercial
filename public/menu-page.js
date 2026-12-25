@@ -111,6 +111,7 @@ function openModal(categoryName, itemIndex) {
     renderOptions(currentItem.optionsPreset);
 
     modal.style.display = "block";
+    modal.querySelector(".modal-body").scrollTop = 0; // start at the top for each item
 
     // Standard Close Logic
     const closeBtn = modal.querySelector(".close");
@@ -219,19 +220,21 @@ function renderCart() {
         grandTotal += lineTotal;
 
         container.innerHTML += `
-            <div class="cart-item" style="display:flex; align-items:center; gap:12px; border-bottom:1px solid #eee; padding:10px 0;">
-                <img src="${fixPath(item.image)}" style="width:50px; height:50px; object-fit:cover; border-radius:5px;">
-                <div style="flex-grow:1;">
-                    <div style="display:flex; justify-content:space-between; font-weight:bold;">
+            <div class="cart-item">
+                <img class="cart-item-photo" src="${fixPath(item.image)}" alt="">
+                <div class="cart-item-info">
+                    <div class="cart-item-heading">
                         <span>${item.name}</span>
                         <span>${formatPrice(lineTotal)}</span>
                     </div>
-                    <small style="color:#666;">${item.options.map(o => o.label).join(", ") || "No extras"}</small>
-                    <div style="margin-top:5px; display:flex; align-items:center; gap:10px;">
-                        <button onclick="changeQty(${index}, -1)">-</button>
-                        <span>${item.quantity}</span>
-                        <button onclick="changeQty(${index}, 1)">+</button>
-                        <button onclick="removeItem(${index})" style="color:red; margin-left:auto; background:none; border:none; cursor:pointer;">Remove</button>
+                    <small class="cart-item-extras">${item.options.map(o => o.label).join(", ") || "No extras"}</small>
+                    <div class="cart-item-actions">
+                        <div class="cart-stepper">
+                            <button type="button" onclick="changeQty(${index}, -1)" aria-label="Decrease quantity" ${item.quantity <= 1 ? "disabled" : ""}>&minus;</button>
+                            <span>${item.quantity}</span>
+                            <button type="button" onclick="changeQty(${index}, 1)" aria-label="Increase quantity">+</button>
+                        </div>
+                        <button type="button" class="cart-remove" onclick="removeItem(${index})">Remove</button>
                     </div>
                 </div>
             </div>

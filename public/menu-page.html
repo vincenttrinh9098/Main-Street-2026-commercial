@@ -84,13 +84,16 @@
     <div class="modal-content">
       <span class="close">&times;</span>
       
-      <img id="modal-item-image" src="" alt="" class="modal-item-image">
-      
-      <h2 id="modal-item-name">Item Name</h2>
-      <p id="modal-item-desc"></p>
-      <p id="modal-item-price">$0.00</p>
-      <div id="modal-options">
-        <!-- Options will be inserted here dynamically -->
+      <!-- Scrolls when the item is too tall; close and Add to Cart stay in place -->
+      <div class="modal-body">
+        <img id="modal-item-image" src="" alt="" class="modal-item-image">
+        
+        <h2 id="modal-item-name">Item Name</h2>
+        <p id="modal-item-desc"></p>
+        <p id="modal-item-price">$0.00</p>
+        <div id="modal-options">
+          <!-- Options will be inserted here dynamically -->
+        </div>
       </div>
 
       <button id="add-to-cart-btn">Add to Cart</button>
