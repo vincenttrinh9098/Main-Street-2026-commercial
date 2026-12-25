@@ -148,6 +148,7 @@ collections:
                     options:
                     - { label: "None (Basic Item)", value: "none" }
                     - { label: "Bread Selection (Sandwiches)", value: "sandwich" }
+                    - { label: "Sandwiches with Cream Cheese", value: "sandwichCreamCheese" }
                     - { label: "Milk Tea Toppings", value: "milkTeaToppings" }
                     - { label: "Classic Bagel Cream Cheese Choices", value: "classicBagelwithCream" }
                     - { label: "Gourmet Bagel Cream Cheese Choices", value: "gourmetBagelwithCream" }
@@ -155,6 +156,10 @@ collections:
                     - { label: "Full Bagel & Cream Cheese List", value: "bagelWithCreamCheese" }
                     - { label: "Toppings for Breakfast Bagels", value: "breakfastBagel" }
                     - { label: "Croissant Proteins & Extras", value: "breakfastCroissant" }
+                    - { label: "Any Bagel (Butter / Peanut Butter)", value: "anyBagel" }
+                    - { label: "Pizza Bagel & Cream Cheese Choices", value: "pizzaBagelWithCream" }
+                    - { label: "Iced Coffee Add-ons", value: "coffeeSyrups" }
+                    - { label: "Spread Tub Size", value: "spreadSize" }
 
           # --- PART 2: OPTION PRESETS (Protects your Radio/Checkbox Logic) ---
           - label: "Option Presets (Required Logic)"
@@ -208,5 +213,30 @@ collections:
 
               - label: "Breakfast Croissant Settings"
                 name: "breakfastCroissant"
+                widget: "list"
+                fields: *preset_fields
+
+              - label: "Any Bagel (Butter / Peanut Butter)"
+                name: "anyBagel"
+                widget: "list"
+                fields: *preset_fields
+
+              - label: "Pizza Bagel & Cream Cheese Choices"
+                name: "pizzaBagelWithCream"
+                widget: "list"
+                fields: *preset_fields
+
+              - label: "Iced Coffee Add-ons"
+                name: "coffeeSyrups"
+                widget: "list"
+                fields: *preset_fields
+
+              - label: "Spread Tub Size"
+                name: "spreadSize"
+                widget: "list"
+                fields: *preset_fields
+
+              - label: "Sandwiches with Cream Cheese"
+                name: "sandwichCreamCheese"
                 widget: "list"
                 fields: *preset_fields

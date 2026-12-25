@@ -30,6 +30,102 @@
             "price": 0
           }
         ]
+      },
+      {
+        "title": "Remove Ingredients (Optional)",
+        "type": "checkbox",
+        "choices": [
+          {
+            "label": "No lettuce",
+            "price": 0
+          },
+          {
+            "label": "No sprouts",
+            "price": 0
+          },
+          {
+            "label": "No tomatoes",
+            "price": 0
+          },
+          {
+            "label": "No onion",
+            "price": 0
+          },
+          {
+            "label": "No cucumbers",
+            "price": 0
+          },
+          {
+            "label": "No mayo",
+            "price": 0
+          },
+          {
+            "label": "No mustard",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "sandwichCreamCheese": [
+      {
+        "title": "Bread Choice (Required)",
+        "type": "radio",
+        "choices": [
+          {
+            "label": "Plain roll",
+            "price": 1
+          },
+          {
+            "label": "Score garlic parmesan roll",
+            "price": 1
+          },
+          {
+            "label": "Jalapeno Score garlic parmesan roll",
+            "price": 1
+          },
+          {
+            "label": "Cheddar roll",
+            "price": 1
+          },
+          {
+            "label": "Croissant",
+            "price": 2
+          },
+          {
+            "label": "Bagel",
+            "price": 0
+          }
+        ]
+      },
+      {
+        "title": "Remove Ingredients (Optional)",
+        "type": "checkbox",
+        "choices": [
+          {
+            "label": "No lettuce",
+            "price": 0
+          },
+          {
+            "label": "No sprouts",
+            "price": 0
+          },
+          {
+            "label": "No tomatoes",
+            "price": 0
+          },
+          {
+            "label": "No onion",
+            "price": 0
+          },
+          {
+            "label": "No cucumbers",
+            "price": 0
+          },
+          {
+            "label": "No cream cheese",
+            "price": 0
+          }
+        ]
       }
     ],
     "milkTeaToppings": [
@@ -39,23 +135,23 @@
         "choices": [
           {
             "label": "Tapioca Pearl",
-            "price": 0.75
+            "price": 1
           },
           {
             "label": "Lychee Jelly",
-            "price": 0.75
+            "price": 1
           },
           {
             "label": "Rainbow Jelly",
-            "price": 0.75
+            "price": 1
           },
           {
             "label": "Coffee Jelly",
-            "price": 0.75
+            "price": 1
           },
           {
             "label": "Mango Jelly",
-            "price": 0.75
+            "price": 1
           },
           {
             "label": "Crystal white pearls",
@@ -403,7 +499,7 @@
         "choices": [
           {
             "label": "Bacon",
-            "price": 0
+            "price": 0.75
           },
           {
             "label": "Ham",
@@ -429,19 +525,19 @@
           },
           {
             "label": "Sprouts",
-            "price": 1.5
+            "price": 2
           },
           {
             "label": "Tomatoes",
-            "price": 1.25
+            "price": 1.5
           },
           {
             "label": "Onion",
-            "price": 1.25
+            "price": 1.5
           },
           {
             "label": "Cucumbers",
-            "price": 1.25
+            "price": 1.5
           },
           {
             "label": "Butter",
@@ -449,7 +545,201 @@
           },
           {
             "label": "Spinach & Mushrooms",
+            "price": 2.25
+          }
+        ]
+      }
+    ],
+    "anyBagel": [
+      {
+        "title": "Bagel Choice (Required)",
+        "type": "radio",
+        "choices": [
+          {
+            "label": "Plain bagel",
+            "price": 0
+          },
+          {
+            "label": "Everything bagel",
+            "price": 0
+          },
+          {
+            "label": "Cinnamon Crunch bagel",
+            "price": 0
+          },
+          {
+            "label": "Sesame bagel",
+            "price": 0
+          },
+          {
+            "label": "Strawberry bagel",
+            "price": 0
+          },
+          {
+            "label": "Cinnamon Raisin bagel",
+            "price": 0
+          },
+          {
+            "label": "Salt bagel",
+            "price": 0
+          },
+          {
+            "label": "Sourdough bagel",
+            "price": 0
+          },
+          {
+            "label": "Onion bagel",
+            "price": 0
+          },
+          {
+            "label": "Garlic bagel",
+            "price": 0
+          },
+          {
+            "label": "Whole Wheat bagel",
+            "price": 0
+          },
+          {
+            "label": "Whole Wheat Raisin bagel",
+            "price": 0
+          },
+          {
+            "label": "Poppy bagel",
+            "price": 0
+          },
+          {
+            "label": "Blueberry bagel",
+            "price": 0
+          },
+          {
+            "label": "Cranberry bagel",
+            "price": 0
+          },
+          {
+            "label": "Blueberry Crunch bagel",
+            "price": 0
+          },
+          {
+            "label": "Chocolate Chip bagel",
+            "price": 0
+          },
+          {
+            "label": "Jalapeno bagel",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "pizzaBagelWithCream": [
+      {
+        "title": "Pizza Bagel Choice (Required)",
+        "type": "radio",
+        "choices": [
+          {
+            "label": "Cheese pizza",
+            "price": 0
+          },
+          {
+            "label": "Pepperoni pizza",
+            "price": 0.75
+          },
+          {
+            "label": "Cheese pizza with jalapeno",
+            "price": 0.75
+          }
+        ]
+      },
+      {
+        "title": "Cream Cheese Choice (Required)",
+        "type": "radio",
+        "choices": [
+          {
+            "label": "Plain cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Jalapeno cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Garlic herb cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Sun-dried tomato cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Green onion cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Spinach and garlic cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Blueberry cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Cinnamon cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Honey walnut cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Strawberry cream cheese",
+            "price": 0
+          },
+          {
+            "label": "Veggie cream cheese",
+            "price": 0
+          }
+        ]
+      }
+    ],
+    "coffeeSyrups": [
+      {
+        "title": "Add-ons",
+        "type": "checkbox",
+        "choices": [
+          {
+            "label": "Cream and sugar",
+            "price": 0
+          },
+          {
+            "label": "Caramel syrup",
+            "price": 1.25
+          },
+          {
+            "label": "Hazelnut syrup",
+            "price": 1.25
+          },
+          {
+            "label": "Vanilla syrup",
+            "price": 1.25
+          },
+          {
+            "label": "Espresso",
             "price": 1.5
+          }
+        ]
+      }
+    ],
+    "spreadSize": [
+      {
+        "title": "Size (Required)",
+        "type": "radio",
+        "choices": [
+          {
+            "label": "3.5 - 4 oz",
+            "price": 0
+          },
+          {
+            "label": "7.5 - 8 oz",
+            "price": 2
           }
         ]
       }
@@ -582,6 +872,34 @@
           "price": "$22.50",
           "image": "images/bagel/bakersdozen.jpg",
           "optionsPreset": "bakersDozen"
+        },
+        {
+          "name": "Pizza Bagel with Cream Cheese",
+          "desc": "Cheese or pepperoni pizza bagel with your choice of cream cheese",
+          "price": "$7.50",
+          "image": "images/bagel/pizza_bagel_cream_cheese.jpg",
+          "optionsPreset": "pizzaBagelWithCream"
+        },
+        {
+          "name": "Bagel with Butter",
+          "desc": "Your choice of bagel served with butter",
+          "price": "$4.50",
+          "image": "images/placeholder.png",
+          "optionsPreset": "anyBagel"
+        },
+        {
+          "name": "Bagel with Peanut Butter",
+          "desc": "Your choice of bagel served with peanut butter",
+          "price": "$4.25",
+          "image": "images/placeholder.png",
+          "optionsPreset": "anyBagel"
+        },
+        {
+          "name": "Whole Wheat Bagel",
+          "desc": "Whole wheat bagel, cream cheese not included",
+          "price": "$2.25",
+          "image": "images/bagel/whole_wheat_bagel.jpg",
+          "optionsPreset": "none"
         }
       ]
     },
@@ -635,7 +953,7 @@
           "desc": "Avocado & vegetables on fresh bread",
           "price": "$8.75",
           "image": "images/sandwich/avacado_veggies.jpg",
-          "optionsPreset": "sandwich"
+          "optionsPreset": "sandwichCreamCheese"
         },
         {
           "name": "Grilled Chicken Club",
@@ -663,7 +981,42 @@
           "desc": "Turkey, cranberry & vegetables on fresh bread",
           "price": "$9.75",
           "image": "images/sandwich/turkey_cranberry_sandwich.jpg",
+          "optionsPreset": "sandwichCreamCheese"
+        },
+        {
+          "name": "Main Street Supreme",
+          "desc": "Supreme sandwich with fresh vegetables on fresh bread",
+          "price": "$10.25",
+          "image": "images/sandwich/main_street_supreme_sandwich.jpg",
           "optionsPreset": "sandwich"
+        },
+        {
+          "name": "Vegetarian Sandwich",
+          "desc": "Plain cream cheese, lettuce, tomatoes, onions, sprouts & cucumbers on fresh bread",
+          "price": "$8.00",
+          "image": "images/sandwich/vegetarian_sandwich.jpg",
+          "optionsPreset": "sandwichCreamCheese"
+        },
+        {
+          "name": "Italian Deluxe Sandwich",
+          "desc": "Ham, salami, pepperoni, pepper jack cheese & vegetables on fresh bread",
+          "price": "$10.99",
+          "image": "images/sandwich/italian_deluxe_sandwich.jpg",
+          "optionsPreset": "sandwich"
+        },
+        {
+          "name": "Nova Lox Open Face",
+          "desc": "Open face bagel with lox, plain cream cheese, capers, tomatoes & onions on each side",
+          "price": "$18.50",
+          "image": "images/sandwich/nova_lox_open_face.jpg",
+          "optionsPreset": "none"
+        },
+        {
+          "name": "Main Street Salad with Caesar Dressing",
+          "desc": "Grilled chicken breast, lettuce, onions, tomatoes, cucumbers & bacon bits with Caesar dressing",
+          "price": "$12.99",
+          "image": "images/placeholder.png",
+          "optionsPreset": "none"
         }
       ]
     },
@@ -732,6 +1085,27 @@
           "price": "$5.25",
           "image": "images/specialty/cinnamon_roll.jpg",
           "optionsPreset": "none"
+        },
+        {
+          "name": "Strawberry Filled Croissant",
+          "desc": "Flaky croissant with sweet strawberry filling",
+          "price": "$5.25",
+          "image": "images/specialty/strawberry_filled_croissant.jpg",
+          "optionsPreset": "none"
+        },
+        {
+          "name": "Jalapeño Cheese Pizza Bagel",
+          "desc": "Pizza bagel topped with melted cheese & sliced jalapeños",
+          "price": "$4.50",
+          "image": "images/specialty/jalapeno_cheese_pizza_bagel.jpg",
+          "optionsPreset": "none"
+        },
+        {
+          "name": "Ham & Cheese Croissant",
+          "desc": "Buttery croissant with ham & melted cheese",
+          "price": "$6.75",
+          "image": "images/specialty/ham_cheese_croissant.jpg",
+          "optionsPreset": "none"
         }
       ]
     },
@@ -786,6 +1160,27 @@
           "price": "$5.25",
           "image": "images/drinks/vietnamese_coffee.jpg",
           "optionsPreset": "none"
+        },
+        {
+          "name": "Vietnamese Hazelnut Iced Coffee",
+          "desc": "Vietnamese coffee with hazelnut flavor over ice",
+          "price": "$7.00",
+          "image": "images/drinks/vietnamese_hazelnut_iced_coffee.jpg",
+          "optionsPreset": "none"
+        },
+        {
+          "name": "Avocado Latte",
+          "desc": "Avocado shake, condensed milk & espresso",
+          "price": "$7.00",
+          "image": "images/drinks/vietnamese_hazelnut_iced_coffee.jpg",
+          "optionsPreset": "none"
+        },
+        {
+          "name": "Iced Coffee",
+          "desc": "22 oz lightly sweetened coffee over ice",
+          "price": "$4.50",
+          "image": "images/placeholder.png",
+          "optionsPreset": "coffeeSyrups"
         }
       ]
     },
@@ -859,6 +1254,34 @@
           "price": "$6.00",
           "image": "images/drinks/matcha_green_tea_snow_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
+        },
+        {
+          "name": "Caramel Matcha Milk Tea",
+          "desc": "Matcha milk tea with caramel syrup",
+          "price": "$6.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "none"
+        },
+        {
+          "name": "Iced Kiwi Milk Tea",
+          "desc": "20 oz iced kiwi milk tea",
+          "price": "$6.00",
+          "image": "images/placeholder.png",
+          "optionsPreset": "milkTeaToppings"
+        },
+        {
+          "name": "Iced Strawberry Tea",
+          "desc": "20 oz iced strawberry tea",
+          "price": "$6.00",
+          "image": "images/drinks/iced_strawberry_tea.jpg",
+          "optionsPreset": "milkTeaToppings"
+        },
+        {
+          "name": "Iced Mango Tea",
+          "desc": "20 oz iced mango tea",
+          "price": "$6.00",
+          "image": "images/drinks/iced_mango_tea.jpg",
+          "optionsPreset": "milkTeaToppings"
         }
       ]
     },
@@ -869,49 +1292,49 @@
           "name": "Banana Berry Smoothie",
           "desc": "Strawberry, banana & non-fat yogurt/ice cream",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/banana_berry_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Berry Sunrise Smoothie",
           "desc": "Strawberry, raspberry, & banana ",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/berry_sunrise_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Chocolate Shake Smoothie",
           "desc": "Chocolate & Ice cream",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/chocolate_shake_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Mocha Blast Smoothie",
           "desc": "Expresso, ice cream & chocolate",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/mocha_blast_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Jamaican Dream Smoothie",
           "desc": "Pineapple, coconut, banana, mango, strawberry & non-fat yogurt/ice cream",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/jamican_dream_smooth.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Lemony Raspberry Smoothie",
           "desc": "Lemon & raspberry blended",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/lemony_raspberry_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Orange Dream Smoothie",
           "desc": "Pineapple, orange & ice cream",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/orange_dream_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
@@ -925,43 +1348,57 @@
           "name": "Peanut Butter Banana Smoothie",
           "desc": "Peanut butter, banana smoothie blend",
           "price": "$7.00",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/peanut_butter_banana_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Purple Rain Smoothie",
           "desc": "Raspberries blended",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/purple_rain_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Malibu Sunset",
           "desc": "Pineapple, orange, & banana smoothie",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/malibu_sunset.png",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Pina Colada",
           "desc": "Pineapple, coconut, & non-fat yogurt",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/pina_colada_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Raspberry Crush",
           "desc": "Raspberries & non-fat yogurt/ice cream",
           "price": "$6.50",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/raspberry_crush_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
         },
         {
           "name": "Lava Flow Smoothie",
           "desc": "Pineapple, coconut, banana & strawberry",
           "price": "$6.75",
-          "image": "images/placeholder.png",
+          "image": "images/drinks/lava_flow_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
+        },
+        {
+          "name": "Peanut Butter Coffee Shake",
+          "desc": "Creamy blend of peanut butter & coffee",
+          "price": "$8.50",
+          "image": "images/placeholder.png",
+          "optionsPreset": "none"
+        },
+        {
+          "name": "Pumpkin Spice Smoothie",
+          "desc": "Pumpkin, banana, almond milk & warm spices",
+          "price": "$7.50",
+          "image": "images/placeholder.png",
+          "optionsPreset": "none"
         }
       ]
     },
@@ -1023,6 +1460,123 @@
           "price": "$6.75",
           "image": "images/drinks/thai_tea_snow_smoothie.jpg",
           "optionsPreset": "milkTeaToppings"
+        },
+        {
+          "name": "Strawberry Snow Smoothie",
+          "desc": "Strawberry blended icy",
+          "price": "$6.75",
+          "image": "images/drinks/strawberry_snow_smoothie.jpg",
+          "optionsPreset": "milkTeaToppings"
+        },
+        {
+          "name": "Kiwi Snow Smoothie",
+          "desc": "Kiwi blended icy",
+          "price": "$6.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "milkTeaToppings"
+        }
+      ]
+    },
+    {
+      "category": "Spreads",
+      "items": [
+        {
+          "name": "Plain Cream Cheese Spread",
+          "desc": "Plain cream cheese, sold by the tub",
+          "price": "$3.75",
+          "image": "images/spreads/plain_cream_cheese_spread.jpg",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Green Onion Spread",
+          "desc": "Cream cheese with chopped green onions, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Garlic & Herb Spread",
+          "desc": "Garlic & herb spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/spreads/garlic_herb_spread.jpg",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Veggie Spread",
+          "desc": "Veggie spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/spreads/veggie_spread.jpg",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Jalapeño Spread",
+          "desc": "Spicy jalapeño cream cheese, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Spinach & Garlic Spread",
+          "desc": "Spinach & garlic spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/spreads/spinach_garlic_spread.jpg",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Sun-Dried Tomato Spread",
+          "desc": "Creamy sun-dried tomato spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Blueberry Spread",
+          "desc": "Blueberry spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Strawberry Spread",
+          "desc": "Sweet strawberry spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Cinnamon Spread",
+          "desc": "Cinnamon spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Honey Walnut Spread",
+          "desc": "Sweet honey & crunchy walnut spread, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Strawberry Jam Spread",
+          "desc": "Strawberry jam, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Peanut Butter Spread",
+          "desc": "Peanut butter, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
+        },
+        {
+          "name": "Butter Spread",
+          "desc": "Creamy butter, sold by the tub",
+          "price": "$3.75",
+          "image": "images/placeholder.png",
+          "optionsPreset": "spreadSize"
         }
       ]
     }
